@@ -1,0 +1,277 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #0f1d3b 0%, #2648c5 62%, #2d50ff 100%);
+  color: #ffffff !important;
+  overflow-x: hidden;
+}
+
+body.analysis-page section {
+  padding: 0 !important;
+}
+
+section {
+  padding-top: 120px !important;
+  padding-bottom: 100px !important;
+}
+
+#destinasi {
+  margin-top: 80px !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+p, a, span, button, input, textarea {
+  color: #ffffff !important;
+  font-family: "Poppins", sans-serif !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+.btn-custom {
+  background: linear-gradient(135deg, #00c6ff 0%, #0072ff 100%);
+  color: #ffffff !important;
+  font-weight: 600;
+  padding: 10px 28px;
+  border-radius: 30px;
+  border: none;
+  transition: 0.25s ease-in-out;
+}
+
+.btn-custom:hover {
+  background: linear-gradient(135deg, #009fe3 0%, #005fd1 100%);
+  transform: translateY(-3px);
+}
+
+.btn-custom-sm {
+  background: rgba(255,255,255,0.15);
+  padding: 6px 18px;
+  border-radius: 20px;
+  border: none;
+  color: #fff !important;
+  font-size: 14px;
+}
+
+.navbar-custom {
+  padding: 22px 70px !important;
+  background: transparent !important;
+}
+
+.navbar-custom .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #00d4ff !important;
+}
+
+.hero-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+  gap: 60px;
+}
+
+.hero-text h1 {
+  font-size: 44px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  margin-top: 12px;
+  font-size: 16px;
+  opacity: 0.92;
+  max-width: 420px;
+}
+
+.hero-img {
+  max-width: 420px;
+}
+
+#destinasi {
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+#destinasi .section-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.section-full {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.destinasi-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 22px;
+  justify-items: center;
+}
+
+.card-destinasi {
+  width: 180px !important; 
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 12px;
+  backdrop-filter: blur(6px);
+  transition: 0.25s ease;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.25);
+}
+
+.card-destinasi img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card-destinasi p {
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.card-destinasi:hover {
+  transform: translateY(-6px);
+}
+
+.tentang-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  justify-content: center;
+}
+
+.tentang-wrapper img {
+  width: 360px;
+}
+
+.tentang-wrapper h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.tentang-wrapper p {
+  margin-top: 12px;
+  font-size: 16px;
+  opacity: 0.92;
+  max-width: 430px;
+}
+
+.footer-area {
+  background: rgba(0,0,0,0.25);
+  padding: 25px;
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.analysis-page {
+  padding-bottom: 80px;
+}
+
+.analysis-wrap .title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.subtitle {
+  opacity: 0.85;
+  max-width: 520px;
+  margin: 0 auto;
+  font-size: 15px;
+}
+
+/* Card input */
+.input-box {
+  margin-top: 25px;
+  width: 55%;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 25px;
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.input-textarea {
+  background: rgba(255,255,255,0.9);
+  border: none;
+  border-radius: 14px;
+  padding: 15px;
+  color: #000 !important;
+}
+
+.input-textarea::placeholder {
+  color: #777 !important;
+}
+
+/* Result box */
+.result-box {
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  width: 40%;
+  margin: 0 auto;
+  padding: 18px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+}
+
+.result-text {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.analysis-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.analysis-wrap {
+  flex: 1;
+}
+
+.footer-area {
+  margin-top: auto;
+}
+
+.navbar-custom {
+  position: relative !important;
+}
+
+section {
+  padding-bottom: 0 !important; /* Supaya halaman lain aman */
+}
+
+/* MATIKAN PADDING GLOBAL SECTION KHUSUS PAGE ANALYSIS */
+.analysis-page + section {
+  padding: 0 !important;
+}
+
+/* PAKSA FOOTER TURUN */
+.analysis-page {
+  min-height: 100vh !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.analysis-page .footer-area {
+  margin-top: auto !important;
+}
+
+.table td,
+.table th {
+  vertical-align: middle !important;
+}
+
+.table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transition: 0.2s;
+}
